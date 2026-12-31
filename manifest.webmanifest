@@ -1,0 +1,17 @@
+{
+  "name": "Guitalele en six mois",
+  "short_name": "Guitalele",
+  "description": "Accordeur, accords, rythmes et chansons, en séances courtes",
+  "lang": "fr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2b33d",
+  "theme_color": "#f2b33d",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
